@@ -1,5 +1,3 @@
-# Configuration
-
 Cette page décrit la configuration de l'environnement de développement du projet SymFE.
 
 ## Configuration de l'IDE
@@ -8,7 +6,7 @@ Environnement de développement intégré (IDE) utilisé : **VSCode**. VSCode es
 
 ## Installation de Symfony
 
-Symfony est disponible via le gestionnaire de dépôt Scoop. Scoop est disponible [ici](https://scoop.sh/).  
-`scoop install symfony-cli`
+Avant d'installer Symfony, il faut d'abord installer le gestionnaire de dépôt Scoop. Scoop est disponible [ici](https://scoop.sh/).  
+Après installation de Scoop, lancer l'installation de symfony via la commande suivante : `scoop install symfony-cli`
 
 
