@@ -53,3 +53,7 @@ Il faut ensuite créé un fichier Procfile à la racine de son projet en ajoutan
 `web: heroku-php-apache2 public/`   
 Normalement, une fois que tout s'est déployer sur Heroku, il est possible d'aller consulter l'URL créé pour l'occasion, ici : [https://symfe.herokuapp.com/](https://symfe.herokuapp.com/).
 Comme nous n'avons pas encore mis de contrôleur, une erreur de symfony 404 est censée nous parvenir ! Cela indique que tout fonctionne correctement. La suite dans le prochain chapitre.
+
+## Mise en place de la partie Front
+
+Il faut suivre la procédure indiqué dans l'article [ici](https://symfony.com/doc/current/frontend/encore/installation.html).
