@@ -58,4 +58,5 @@ Comme nous n'avons pas encore mis de contrôleur, une erreur de symfony 404 est 
 
 Il faut suivre la procédure indiqué dans l'article [ici](https://symfony.com/doc/current/frontend/encore/installation.html). Puis [celle-ci](https://symfony.com/doc/current/frontend/encore/simple-example.html) pour la mise en place du serveur nodejs de développement.  
 Enfin, sur Heroku, il faut penser à ajouter un buildpack (celui de node) avant d'uploader le code sur Github.  
-**Bootstrap** : https://symfony.com/doc/current/frontend/encore/bootstrap.html
+**Bootstrap** : https://symfony.com/doc/current/frontend/encore/bootstrap.html   
+Pour faire fonctionner bootstrap >5.x : `npm install @popperjs/core --save-dev`
