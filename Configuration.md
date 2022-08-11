@@ -19,7 +19,7 @@ Une fois VSCode lancé sur le projet, il est possible de mettre son code sur un 
 ### Publication sur Github
 
 Cliquer sur l'onglet gestionnaire du code source puis sur Publier Branch.  
-![Publier branch](https://github.com/carmodysan/symfe/blob/main/doc/img/01_Publier-branch.jpg)   
+![Publier branch](https://github.com/carmodysan/symfe/blob/main/doc/img/001_Publier-branch.jpg)   
 Si vous n'êtes pas déjà connecté à Github depuis VSCode, l'IDE va vous demander la connexion. Une fois connecté, il vous proposera de sélectionner un projet **public** ou **private**.   
 
 ### Test de bon fonctionnement
@@ -42,7 +42,7 @@ On redémarrre le serveur web :
 
 ### Heroku
 
-Afin de tester son site _en vrai_, c'est plus intéressant de le déployer sur internet. Heroku est tout indiqué pour ce genre de tâche. Sur Heroku, il faut créer une nouvelle **app**. Sur l'app nouvellement créée, dans l'onglet Deploy, il faut configurer le déploiement avec Github et mettre l'auto déploiement en route.   
+Afin de tester son site _en vrai_, c'est plus intéressant de le déployer sur internet. Heroku est tout indiqué pour ce genre de tâche. La documentation se trouve [ici](https://devcenter.heroku.com/articles/deploying-symfony4). Sur Heroku, il faut créer une nouvelle **app**. Sur l'app nouvellement créée, dans l'onglet Deploy, il faut configurer le déploiement avec Github et mettre l'auto déploiement en route.   
 Il faut modifier les variables d'environnement dans Heroku et en ajouter une qui se nomme **APP_ENV** avec la valeur **prod**.
 Il faut également modifier la stack d'heroku et passer sur la dernière stack (à l'heure où j'écris ces lignes : Heroku-22).   
 Il faut également ajouter le pack apache :   
@@ -50,4 +50,4 @@ Il faut également ajouter le pack apache :
 Il faut ensuite créé un fichier Procfile à la racine de son projet en ajoutant le texte suivant :    
 `web: heroku-php-apache2 public/`   
 Normalement, une fois que tout s'est déployer sur Heroku, il est possible d'aller consulter l'URL créé pour l'occasion, ici : [https://symfe.herokuapp.com/](https://symfe.herokuapp.com/).
-Comme nous n'avons pas encore mis de contrôleur, une erreur de symfony 404 est censé nous parvenir ! Cela indique que tout fonctionne correctement.
+Comme nous n'avons pas encore mis de contrôleur, une erreur de symfony 404 est censée nous parvenir ! Cela indique que tout fonctionne correctement. La suite dans le prochain chapitre.
