@@ -12,7 +12,9 @@ Environnement de développement intégré (IDE) utilisé : **VSCode**. VSCode es
 ### Création d'un projet
 
 Pour créer un projet symfony, il suffit de taper la commande suivante :   
-`symfony new symfe --webapp`  
+`symfony new symfe --webapp`   
+Cela utilise le logiciel **composer**, s'il faut le mettre à jour, il faut taper la commande suivante :   
+`composer selfupdate`   
 Après quelques minutes, le projet est créé.   
 Une fois VSCode lancé sur le projet, il est possible de mettre son code sur un dépôt de type Github. 
 
